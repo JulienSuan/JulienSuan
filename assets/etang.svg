@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="72" viewBox="0 0 960 72" fill="none">
+  <title>Un soleil de cuivre au-dessus des brumes du lac</title>
+  <style>
+    .ridge{fill:#4c7774}.lake{stroke:#538784}
+    @media(prefers-color-scheme:dark){.ridge{fill:#95b9ac}.lake{stroke:#95b9ac}}
+    @media(prefers-reduced-motion:no-preference){
+      .glint{animation:drift 6s ease-in-out infinite alternate}
+      .mist{animation:drift 9s ease-in-out infinite alternate-reverse}
+      @keyframes drift{from{transform:translateX(-5px)}to{transform:translateX(6px)}}
+    }
+  </style>
+  <circle cx="480" cy="27" r="15" fill="#db855f"/>
+  <g class="ridge">
+    <path opacity=".34" d="M259 43Q331 42 356 36L385 32 413 25 428 27 442 24 462 31 472 30 499 39 520 44Z"/>
+    <path opacity=".7" d="M283 44Q350 44 380 36L394 38 421 33 434 36 444 35 466 41 476 44Z"/>
+    <path opacity=".5" d="M479 44L512 33 531 31 561 20 578 26 596 36 626 38 680 44Z"/>
+    <path d="M504 44L519 38 536 39 561 32 586 38 596 36 612 41 684 44Z"/>
+    <path d="M390 17Q395 16 400 20Q403 15 411 14Q404 17 400 23Q397 19 390 17M420 9Q423 8 427 11Q430 7 435 7Q430 9 427 14Z"/>
+  </g>
+  <g class="lake" stroke-linecap="round">
+    <path opacity=".4" d="M40 44H920M300 48H393M580 48H670M412 54H453M498 54H566"/>
+    <path class="mist" opacity=".8" d="M333 41h93m109-4h52M321 50h53m31 0h19m121 0h54"/>
+  </g>
+  <path class="glint" stroke="#db855f" stroke-linecap="round" stroke-width="2" d="M461 47h35m-44 4h15m4 0h34m-39 5h23m-9 5h8"/>
+</svg>
